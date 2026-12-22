@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/43959f7a-507c-4892-a7c2-2b5179622171
 
 El script realiza los siguientes pasos:
 
-1.  **Extracción de Datos**: Utiliza el paquete `worldfootballR` para descargar datos de traspasos desde Transfermarkt.com para un rango de años definido (por defecto, de 2017 a 2025). Para evitar sobrecargar el servidor, el script hace una pausa de 10 minutos entre la consulta de cada año. Puedes reducirlo al tiempo que quieras, pero no te recomendaría no hacer pausas porque el servidor te va a bloquear.
+1.  **Extracción de Datos**: Usa el paquete `worldfootballR` para saber qué equipos jugaron en La Liga cada temporada (por defecto, de 2017/18 a 2024/25) y lee con `rvest` la tabla de llegadas de cada uno en Transfermarkt.com. Para no sobrecargar el servidor, espera 5 segundos entre equipos y 2 minutos entre temporadas. No recomiendo quitar las pausas porque el servidor te puede bloquear. Cada temporada se guarda en `datos_brutos/`: si la descarga se corta, al relanzar el script solo se piden las que falten.
 
 2.  **Limpieza de Datos**:
     *   Filtra los datos para quedarse únicamente con los traspasos realizados entre equipos de La Liga.
@@ -34,7 +34,7 @@ El script realiza los siguientes pasos:
 2.  **Instalación de Paquetes**:
     Abre una consola de R y ejecuta el siguiente comando para instalar las dependencias:
     ```r
-    install.packages(c("worldfootballR", "tidyverse"))
+    install.packages(c("worldfootballR", "rvest", "tidyverse"))
     ```
 
 3.  **Ejecutar el Script**:
@@ -42,7 +42,7 @@ El script realiza los siguientes pasos:
     ```r
     source("getTransfers.R")
     ```
-    El script puede tardar bastante en completarse debido a la pausa de 10 minutos entre cada año.
+    El script tarda alrededor de media hora por las pausas entre peticiones.
 
 ## Salida
 

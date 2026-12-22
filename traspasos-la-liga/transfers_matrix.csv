@@ -1,0 +1,813 @@
+origen,destino,transfers,loans,totals
+Atlético de Madrid,Real Madrid,1,0,1
+Valencia CF,Real Madrid,0,0,0
+Athletic Bilbao,Real Madrid,0,0,0
+Real Sociedad,Real Madrid,1,0,1
+Villarreal CF,Real Madrid,0,0,0
+Real Betis,Real Madrid,1,0,1
+Espanyol,Real Madrid,1,0,1
+UD Las Palmas,Real Madrid,0,0,0
+Girona FC,Real Madrid,0,0,0
+Deportivo Alavés,Real Madrid,0,0,0
+Dep. La Coruña,Real Madrid,0,0,0
+Getafe CF,Real Madrid,0,0,0
+Levante UD,Real Madrid,0,0,0
+SD Eibar,Real Madrid,0,0,0
+CD Leganés,Real Madrid,0,0,0
+Málaga CF,Real Madrid,0,0,0
+FC Barcelona,Real Madrid,0,0,0
+Sevilla FC,Real Madrid,0,0,0
+Celta de Vigo,Real Madrid,0,0,0
+Rayo Vallecano,Real Madrid,1,0,1
+Real Valladolid,Real Madrid,0,0,0
+SD Huesca,Real Madrid,0,0,0
+RCD Mallorca,Real Madrid,0,0,0
+CA Osasuna,Real Madrid,0,0,0
+Granada CF,Real Madrid,0,0,0
+Cádiz CF,Real Madrid,0,0,0
+Elche CF,Real Madrid,0,0,0
+UD Almería,Real Madrid,0,0,0
+Real Madrid,Atlético de Madrid,1,0,1
+Valencia CF,Atlético de Madrid,3,0,3
+Athletic Bilbao,Atlético de Madrid,0,0,0
+Real Sociedad,Atlético de Madrid,1,0,1
+Villarreal CF,Atlético de Madrid,2,0,2
+Real Betis,Atlético de Madrid,1,0,1
+Espanyol,Atlético de Madrid,1,0,1
+UD Las Palmas,Atlético de Madrid,0,0,0
+Girona FC,Atlético de Madrid,0,0,0
+Deportivo Alavés,Atlético de Madrid,0,0,0
+Dep. La Coruña,Atlético de Madrid,0,0,0
+Getafe CF,Atlético de Madrid,0,0,0
+Levante UD,Atlético de Madrid,0,0,0
+SD Eibar,Atlético de Madrid,0,0,0
+CD Leganés,Atlético de Madrid,0,0,0
+Málaga CF,Atlético de Madrid,0,0,0
+FC Barcelona,Atlético de Madrid,3,2,5
+Sevilla FC,Atlético de Madrid,1,0,1
+Celta de Vigo,Atlético de Madrid,2,0,2
+Rayo Vallecano,Atlético de Madrid,0,0,0
+Real Valladolid,Atlético de Madrid,0,0,0
+SD Huesca,Atlético de Madrid,0,0,0
+RCD Mallorca,Atlético de Madrid,0,0,0
+CA Osasuna,Atlético de Madrid,0,0,0
+Granada CF,Atlético de Madrid,1,0,1
+Cádiz CF,Atlético de Madrid,0,0,0
+Elche CF,Atlético de Madrid,0,0,0
+UD Almería,Atlético de Madrid,0,0,0
+Real Madrid,Valencia CF,0,0,0
+Atlético de Madrid,Valencia CF,2,2,4
+Athletic Bilbao,Valencia CF,0,0,0
+Real Sociedad,Valencia CF,0,1,1
+Villarreal CF,Valencia CF,1,2,3
+Real Betis,Valencia CF,0,0,0
+Espanyol,Valencia CF,0,0,0
+UD Las Palmas,Valencia CF,0,0,0
+Girona FC,Valencia CF,0,0,0
+Deportivo Alavés,Valencia CF,2,0,2
+Dep. La Coruña,Valencia CF,0,0,0
+Getafe CF,Valencia CF,1,1,2
+Levante UD,Valencia CF,1,0,1
+SD Eibar,Valencia CF,0,0,0
+CD Leganés,Valencia CF,0,0,0
+Málaga CF,Valencia CF,0,0,0
+FC Barcelona,Valencia CF,1,1,2
+Sevilla FC,Valencia CF,0,1,1
+Celta de Vigo,Valencia CF,3,1,4
+Rayo Vallecano,Valencia CF,1,0,1
+Real Valladolid,Valencia CF,0,0,0
+SD Huesca,Valencia CF,0,0,0
+RCD Mallorca,Valencia CF,1,0,1
+CA Osasuna,Valencia CF,0,0,0
+Granada CF,Valencia CF,1,0,1
+Cádiz CF,Valencia CF,0,0,0
+Elche CF,Valencia CF,0,0,0
+UD Almería,Valencia CF,0,0,0
+Real Madrid,Athletic Bilbao,0,0,0
+Atlético de Madrid,Athletic Bilbao,0,0,0
+Valencia CF,Athletic Bilbao,0,0,0
+Real Sociedad,Athletic Bilbao,1,0,1
+Villarreal CF,Athletic Bilbao,0,0,0
+Real Betis,Athletic Bilbao,0,0,0
+Espanyol,Athletic Bilbao,0,0,0
+UD Las Palmas,Athletic Bilbao,0,0,0
+Girona FC,Athletic Bilbao,0,0,0
+Deportivo Alavés,Athletic Bilbao,3,0,3
+Dep. La Coruña,Athletic Bilbao,0,0,0
+Getafe CF,Athletic Bilbao,0,0,0
+Levante UD,Athletic Bilbao,0,0,0
+SD Eibar,Athletic Bilbao,2,0,2
+CD Leganés,Athletic Bilbao,0,0,0
+Málaga CF,Athletic Bilbao,0,0,0
+FC Barcelona,Athletic Bilbao,0,0,0
+Sevilla FC,Athletic Bilbao,0,0,0
+Celta de Vigo,Athletic Bilbao,0,1,1
+Rayo Vallecano,Athletic Bilbao,0,0,0
+Real Valladolid,Athletic Bilbao,0,0,0
+SD Huesca,Athletic Bilbao,0,0,0
+RCD Mallorca,Athletic Bilbao,1,0,1
+CA Osasuna,Athletic Bilbao,0,0,0
+Granada CF,Athletic Bilbao,0,0,0
+Cádiz CF,Athletic Bilbao,0,0,0
+Elche CF,Athletic Bilbao,0,0,0
+UD Almería,Athletic Bilbao,0,0,0
+Real Madrid,Real Sociedad,3,2,5
+Atlético de Madrid,Real Sociedad,1,1,2
+Valencia CF,Real Sociedad,0,0,0
+Athletic Bilbao,Real Sociedad,1,0,1
+Villarreal CF,Real Sociedad,0,0,0
+Real Betis,Real Sociedad,0,0,0
+Espanyol,Real Sociedad,0,0,0
+UD Las Palmas,Real Sociedad,0,0,0
+Girona FC,Real Sociedad,0,0,0
+Deportivo Alavés,Real Sociedad,1,0,1
+Dep. La Coruña,Real Sociedad,0,0,0
+Getafe CF,Real Sociedad,0,0,0
+Levante UD,Real Sociedad,0,0,0
+SD Eibar,Real Sociedad,0,0,0
+CD Leganés,Real Sociedad,0,0,0
+Málaga CF,Real Sociedad,0,0,0
+FC Barcelona,Real Sociedad,0,0,0
+Sevilla FC,Real Sociedad,1,0,1
+Celta de Vigo,Real Sociedad,1,0,1
+Rayo Vallecano,Real Sociedad,0,0,0
+Real Valladolid,Real Sociedad,0,0,0
+SD Huesca,Real Sociedad,0,0,0
+RCD Mallorca,Real Sociedad,0,0,0
+CA Osasuna,Real Sociedad,0,0,0
+Granada CF,Real Sociedad,0,0,0
+Cádiz CF,Real Sociedad,0,0,0
+Elche CF,Real Sociedad,0,0,0
+UD Almería,Real Sociedad,1,0,1
+Real Madrid,Villarreal CF,0,1,1
+Atlético de Madrid,Villarreal CF,0,0,0
+Valencia CF,Villarreal CF,2,0,2
+Athletic Bilbao,Villarreal CF,0,0,0
+Real Sociedad,Villarreal CF,1,0,1
+Real Betis,Villarreal CF,2,0,2
+Espanyol,Villarreal CF,2,0,2
+UD Las Palmas,Villarreal CF,1,0,1
+Girona FC,Villarreal CF,1,1,2
+Deportivo Alavés,Villarreal CF,0,0,0
+Dep. La Coruña,Villarreal CF,0,0,0
+Getafe CF,Villarreal CF,0,0,0
+Levante UD,Villarreal CF,0,0,0
+SD Eibar,Villarreal CF,1,0,1
+CD Leganés,Villarreal CF,1,0,1
+Málaga CF,Villarreal CF,1,0,1
+FC Barcelona,Villarreal CF,0,0,0
+Sevilla FC,Villarreal CF,0,0,0
+Celta de Vigo,Villarreal CF,1,0,1
+Rayo Vallecano,Villarreal CF,1,0,1
+Real Valladolid,Villarreal CF,0,0,0
+SD Huesca,Villarreal CF,0,0,0
+RCD Mallorca,Villarreal CF,0,0,0
+CA Osasuna,Villarreal CF,0,0,0
+Granada CF,Villarreal CF,0,0,0
+Cádiz CF,Villarreal CF,0,0,0
+Elche CF,Villarreal CF,1,0,1
+UD Almería,Villarreal CF,0,0,0
+Real Madrid,Real Betis,0,0,0
+Atlético de Madrid,Real Betis,0,0,0
+Valencia CF,Real Betis,0,0,0
+Athletic Bilbao,Real Betis,0,0,0
+Real Sociedad,Real Betis,3,1,4
+Villarreal CF,Real Betis,0,1,1
+Espanyol,Real Betis,2,0,2
+UD Las Palmas,Real Betis,0,0,0
+Girona FC,Real Betis,0,0,0
+Deportivo Alavés,Real Betis,1,0,1
+Dep. La Coruña,Real Betis,0,0,0
+Getafe CF,Real Betis,1,0,1
+Levante UD,Real Betis,1,0,1
+SD Eibar,Real Betis,1,0,1
+CD Leganés,Real Betis,0,0,0
+Málaga CF,Real Betis,0,0,0
+FC Barcelona,Real Betis,6,4,10
+Sevilla FC,Real Betis,0,0,0
+Celta de Vigo,Real Betis,0,0,0
+Rayo Vallecano,Real Betis,0,0,0
+Real Valladolid,Real Betis,0,0,0
+SD Huesca,Real Betis,0,0,0
+RCD Mallorca,Real Betis,0,0,0
+CA Osasuna,Real Betis,1,0,1
+Granada CF,Real Betis,1,0,1
+Cádiz CF,Real Betis,0,0,0
+Elche CF,Real Betis,0,0,0
+UD Almería,Real Betis,0,0,0
+Real Madrid,Espanyol,0,0,0
+Atlético de Madrid,Espanyol,0,0,0
+Valencia CF,Espanyol,1,0,1
+Athletic Bilbao,Espanyol,1,0,1
+Real Sociedad,Espanyol,1,1,2
+Villarreal CF,Espanyol,1,2,3
+Real Betis,Espanyol,0,1,1
+UD Las Palmas,Espanyol,0,0,0
+Girona FC,Espanyol,0,0,0
+Deportivo Alavés,Espanyol,0,0,0
+Dep. La Coruña,Espanyol,0,0,0
+Getafe CF,Espanyol,1,0,1
+Levante UD,Espanyol,1,0,1
+SD Eibar,Espanyol,0,0,0
+CD Leganés,Espanyol,1,0,1
+Málaga CF,Espanyol,0,0,0
+FC Barcelona,Espanyol,1,0,1
+Sevilla FC,Espanyol,2,1,3
+Celta de Vigo,Espanyol,2,1,3
+Rayo Vallecano,Espanyol,0,0,0
+Real Valladolid,Espanyol,1,0,1
+SD Huesca,Espanyol,0,0,0
+RCD Mallorca,Espanyol,1,0,1
+CA Osasuna,Espanyol,0,0,0
+Granada CF,Espanyol,0,0,0
+Cádiz CF,Espanyol,0,0,0
+Elche CF,Espanyol,0,0,0
+UD Almería,Espanyol,2,0,2
+Real Madrid,UD Las Palmas,0,0,0
+Atlético de Madrid,UD Las Palmas,0,1,1
+Valencia CF,UD Las Palmas,0,1,1
+Athletic Bilbao,UD Las Palmas,0,0,0
+Real Sociedad,UD Las Palmas,0,0,0
+Villarreal CF,UD Las Palmas,0,0,0
+Real Betis,UD Las Palmas,0,0,0
+Espanyol,UD Las Palmas,0,0,0
+Girona FC,UD Las Palmas,0,0,0
+Deportivo Alavés,UD Las Palmas,0,0,0
+Dep. La Coruña,UD Las Palmas,0,0,0
+Getafe CF,UD Las Palmas,2,0,2
+Levante UD,UD Las Palmas,0,0,0
+SD Eibar,UD Las Palmas,0,1,1
+CD Leganés,UD Las Palmas,0,0,0
+Málaga CF,UD Las Palmas,0,0,0
+FC Barcelona,UD Las Palmas,0,2,2
+Sevilla FC,UD Las Palmas,0,1,1
+Celta de Vigo,UD Las Palmas,0,0,0
+Rayo Vallecano,UD Las Palmas,0,0,0
+Real Valladolid,UD Las Palmas,0,0,0
+SD Huesca,UD Las Palmas,0,0,0
+RCD Mallorca,UD Las Palmas,0,0,0
+CA Osasuna,UD Las Palmas,0,0,0
+Granada CF,UD Las Palmas,0,0,0
+Cádiz CF,UD Las Palmas,0,0,0
+Elche CF,UD Las Palmas,0,0,0
+UD Almería,UD Las Palmas,0,0,0
+Real Madrid,Girona FC,1,1,2
+Atlético de Madrid,Girona FC,0,1,1
+Valencia CF,Girona FC,1,0,1
+Athletic Bilbao,Girona FC,1,0,1
+Real Sociedad,Girona FC,0,0,0
+Villarreal CF,Girona FC,1,1,2
+Real Betis,Girona FC,0,0,0
+Espanyol,Girona FC,1,0,1
+UD Las Palmas,Girona FC,0,0,0
+Deportivo Alavés,Girona FC,0,0,0
+Dep. La Coruña,Girona FC,0,0,0
+Getafe CF,Girona FC,1,0,1
+Levante UD,Girona FC,0,0,0
+SD Eibar,Girona FC,0,0,0
+CD Leganés,Girona FC,2,0,2
+Málaga CF,Girona FC,0,0,0
+FC Barcelona,Girona FC,0,3,3
+Sevilla FC,Girona FC,0,0,0
+Celta de Vigo,Girona FC,1,0,1
+Rayo Vallecano,Girona FC,1,0,1
+Real Valladolid,Girona FC,1,0,1
+SD Huesca,Girona FC,0,0,0
+RCD Mallorca,Girona FC,0,0,0
+CA Osasuna,Girona FC,0,0,0
+Granada CF,Girona FC,0,0,0
+Cádiz CF,Girona FC,0,0,0
+Elche CF,Girona FC,0,0,0
+UD Almería,Girona FC,0,0,0
+Real Madrid,Deportivo Alavés,2,1,3
+Atlético de Madrid,Deportivo Alavés,1,3,4
+Valencia CF,Deportivo Alavés,1,3,4
+Athletic Bilbao,Deportivo Alavés,1,1,2
+Real Sociedad,Deportivo Alavés,2,3,5
+Villarreal CF,Deportivo Alavés,1,3,4
+Real Betis,Deportivo Alavés,1,4,5
+Espanyol,Deportivo Alavés,1,1,2
+UD Las Palmas,Deportivo Alavés,0,0,0
+Girona FC,Deportivo Alavés,0,0,0
+Dep. La Coruña,Deportivo Alavés,0,0,0
+Getafe CF,Deportivo Alavés,0,1,1
+Levante UD,Deportivo Alavés,0,0,0
+SD Eibar,Deportivo Alavés,0,0,0
+CD Leganés,Deportivo Alavés,0,0,0
+Málaga CF,Deportivo Alavés,0,0,0
+FC Barcelona,Deportivo Alavés,0,1,1
+Sevilla FC,Deportivo Alavés,0,2,2
+Celta de Vigo,Deportivo Alavés,1,2,3
+Rayo Vallecano,Deportivo Alavés,0,0,0
+Real Valladolid,Deportivo Alavés,0,0,0
+SD Huesca,Deportivo Alavés,0,0,0
+RCD Mallorca,Deportivo Alavés,0,0,0
+CA Osasuna,Deportivo Alavés,1,0,1
+Granada CF,Deportivo Alavés,0,0,0
+Cádiz CF,Deportivo Alavés,0,0,0
+Elche CF,Deportivo Alavés,0,0,0
+UD Almería,Deportivo Alavés,1,0,1
+Real Madrid,Dep. La Coruña,0,0,0
+Atlético de Madrid,Dep. La Coruña,0,0,0
+Valencia CF,Dep. La Coruña,0,1,1
+Athletic Bilbao,Dep. La Coruña,1,0,1
+Real Sociedad,Dep. La Coruña,0,0,0
+Villarreal CF,Dep. La Coruña,0,0,0
+Real Betis,Dep. La Coruña,0,0,0
+Espanyol,Dep. La Coruña,0,0,0
+UD Las Palmas,Dep. La Coruña,0,0,0
+Girona FC,Dep. La Coruña,0,0,0
+Deportivo Alavés,Dep. La Coruña,0,0,0
+Getafe CF,Dep. La Coruña,0,0,0
+Levante UD,Dep. La Coruña,0,0,0
+SD Eibar,Dep. La Coruña,0,0,0
+CD Leganés,Dep. La Coruña,0,0,0
+Málaga CF,Dep. La Coruña,0,0,0
+FC Barcelona,Dep. La Coruña,0,0,0
+Sevilla FC,Dep. La Coruña,1,0,1
+Celta de Vigo,Dep. La Coruña,0,0,0
+Rayo Vallecano,Dep. La Coruña,0,0,0
+Real Valladolid,Dep. La Coruña,0,0,0
+SD Huesca,Dep. La Coruña,0,0,0
+RCD Mallorca,Dep. La Coruña,0,0,0
+CA Osasuna,Dep. La Coruña,0,0,0
+Granada CF,Dep. La Coruña,0,0,0
+Cádiz CF,Dep. La Coruña,0,0,0
+Elche CF,Dep. La Coruña,0,0,0
+UD Almería,Dep. La Coruña,0,0,0
+Real Madrid,Getafe CF,2,3,5
+Atlético de Madrid,Getafe CF,1,2,3
+Valencia CF,Getafe CF,2,1,3
+Athletic Bilbao,Getafe CF,1,0,1
+Real Sociedad,Getafe CF,4,3,7
+Villarreal CF,Getafe CF,2,3,5
+Real Betis,Getafe CF,3,1,4
+Espanyol,Getafe CF,0,0,0
+UD Las Palmas,Getafe CF,0,1,1
+Girona FC,Getafe CF,0,0,0
+Deportivo Alavés,Getafe CF,0,0,0
+Dep. La Coruña,Getafe CF,1,0,1
+Levante UD,Getafe CF,1,0,1
+SD Eibar,Getafe CF,1,0,1
+CD Leganés,Getafe CF,0,0,0
+Málaga CF,Getafe CF,0,0,0
+FC Barcelona,Getafe CF,2,2,4
+Sevilla FC,Getafe CF,2,3,5
+Celta de Vigo,Getafe CF,0,2,2
+Rayo Vallecano,Getafe CF,0,0,0
+Real Valladolid,Getafe CF,1,0,1
+SD Huesca,Getafe CF,0,0,0
+RCD Mallorca,Getafe CF,0,0,0
+CA Osasuna,Getafe CF,0,0,0
+Granada CF,Getafe CF,0,0,0
+Cádiz CF,Getafe CF,1,0,1
+Elche CF,Getafe CF,0,0,0
+UD Almería,Getafe CF,0,0,0
+Real Madrid,Levante UD,2,2,4
+Atlético de Madrid,Levante UD,0,0,0
+Valencia CF,Levante UD,1,1,2
+Athletic Bilbao,Levante UD,0,0,0
+Real Sociedad,Levante UD,0,0,0
+Villarreal CF,Levante UD,1,1,2
+Real Betis,Levante UD,1,1,2
+Espanyol,Levante UD,1,0,1
+UD Las Palmas,Levante UD,0,0,0
+Girona FC,Levante UD,0,0,0
+Deportivo Alavés,Levante UD,0,0,0
+Dep. La Coruña,Levante UD,0,1,1
+Getafe CF,Levante UD,1,0,1
+SD Eibar,Levante UD,1,1,2
+CD Leganés,Levante UD,0,0,0
+Málaga CF,Levante UD,0,0,0
+FC Barcelona,Levante UD,0,0,0
+Sevilla FC,Levante UD,0,0,0
+Celta de Vigo,Levante UD,1,1,2
+Rayo Vallecano,Levante UD,0,0,0
+Real Valladolid,Levante UD,0,0,0
+SD Huesca,Levante UD,0,0,0
+RCD Mallorca,Levante UD,0,0,0
+CA Osasuna,Levante UD,1,0,1
+Granada CF,Levante UD,1,0,1
+Cádiz CF,Levante UD,0,0,0
+Elche CF,Levante UD,0,0,0
+UD Almería,Levante UD,0,0,0
+Real Madrid,SD Eibar,0,0,0
+Atlético de Madrid,SD Eibar,0,0,0
+Valencia CF,SD Eibar,2,1,3
+Athletic Bilbao,SD Eibar,0,0,0
+Real Sociedad,SD Eibar,1,1,2
+Villarreal CF,SD Eibar,0,0,0
+Real Betis,SD Eibar,1,0,1
+Espanyol,SD Eibar,2,0,2
+UD Las Palmas,SD Eibar,0,0,0
+Girona FC,SD Eibar,0,0,0
+Deportivo Alavés,SD Eibar,0,0,0
+Dep. La Coruña,SD Eibar,0,0,0
+Getafe CF,SD Eibar,0,0,0
+Levante UD,SD Eibar,0,0,0
+CD Leganés,SD Eibar,0,0,0
+Málaga CF,SD Eibar,1,0,1
+FC Barcelona,SD Eibar,1,2,3
+Sevilla FC,SD Eibar,0,2,2
+Celta de Vigo,SD Eibar,0,0,0
+Rayo Vallecano,SD Eibar,0,0,0
+Real Valladolid,SD Eibar,0,0,0
+SD Huesca,SD Eibar,0,0,0
+RCD Mallorca,SD Eibar,0,0,0
+CA Osasuna,SD Eibar,0,0,0
+Granada CF,SD Eibar,0,0,0
+Cádiz CF,SD Eibar,0,0,0
+Elche CF,SD Eibar,0,0,0
+UD Almería,SD Eibar,0,0,0
+Real Madrid,CD Leganés,0,2,2
+Atlético de Madrid,CD Leganés,0,0,0
+Valencia CF,CD Leganés,0,0,0
+Athletic Bilbao,CD Leganés,2,2,4
+Real Sociedad,CD Leganés,1,2,3
+Villarreal CF,CD Leganés,0,1,1
+Real Betis,CD Leganés,1,2,3
+Espanyol,CD Leganés,0,0,0
+UD Las Palmas,CD Leganés,1,0,1
+Girona FC,CD Leganés,0,0,0
+Deportivo Alavés,CD Leganés,2,0,2
+Dep. La Coruña,CD Leganés,0,0,0
+Getafe CF,CD Leganés,0,0,0
+Levante UD,CD Leganés,0,0,0
+SD Eibar,CD Leganés,1,0,1
+Málaga CF,CD Leganés,0,0,0
+FC Barcelona,CD Leganés,0,0,0
+Sevilla FC,CD Leganés,2,4,6
+Celta de Vigo,CD Leganés,1,1,2
+Rayo Vallecano,CD Leganés,0,0,0
+Real Valladolid,CD Leganés,0,0,0
+SD Huesca,CD Leganés,0,0,0
+RCD Mallorca,CD Leganés,1,0,1
+CA Osasuna,CD Leganés,0,0,0
+Granada CF,CD Leganés,0,0,0
+Cádiz CF,CD Leganés,0,0,0
+Elche CF,CD Leganés,0,0,0
+UD Almería,CD Leganés,0,0,0
+Real Madrid,Málaga CF,0,0,0
+Atlético de Madrid,Málaga CF,0,0,0
+Valencia CF,Málaga CF,0,0,0
+Athletic Bilbao,Málaga CF,0,0,0
+Real Sociedad,Málaga CF,0,0,0
+Villarreal CF,Málaga CF,0,0,0
+Real Betis,Málaga CF,0,0,0
+Espanyol,Málaga CF,0,1,1
+UD Las Palmas,Málaga CF,0,0,0
+Girona FC,Málaga CF,0,0,0
+Deportivo Alavés,Málaga CF,0,0,0
+Dep. La Coruña,Málaga CF,0,0,0
+Getafe CF,Málaga CF,1,0,1
+Levante UD,Málaga CF,0,1,1
+SD Eibar,Málaga CF,1,0,1
+CD Leganés,Málaga CF,0,0,0
+FC Barcelona,Málaga CF,0,0,0
+Sevilla FC,Málaga CF,0,0,0
+Celta de Vigo,Málaga CF,0,0,0
+Rayo Vallecano,Málaga CF,0,0,0
+Real Valladolid,Málaga CF,0,0,0
+SD Huesca,Málaga CF,0,0,0
+RCD Mallorca,Málaga CF,0,0,0
+CA Osasuna,Málaga CF,0,0,0
+Granada CF,Málaga CF,0,0,0
+Cádiz CF,Málaga CF,0,0,0
+Elche CF,Málaga CF,0,0,0
+UD Almería,Málaga CF,0,0,0
+Real Madrid,FC Barcelona,0,0,0
+Atlético de Madrid,FC Barcelona,1,1,2
+Valencia CF,FC Barcelona,1,1,2
+Athletic Bilbao,FC Barcelona,1,0,1
+Real Sociedad,FC Barcelona,0,0,0
+Villarreal CF,FC Barcelona,0,0,0
+Real Betis,FC Barcelona,2,0,2
+Espanyol,FC Barcelona,0,0,0
+UD Las Palmas,FC Barcelona,0,0,0
+Girona FC,FC Barcelona,2,0,2
+Deportivo Alavés,FC Barcelona,0,0,0
+Dep. La Coruña,FC Barcelona,0,0,0
+Getafe CF,FC Barcelona,0,0,0
+Levante UD,FC Barcelona,0,0,0
+SD Eibar,FC Barcelona,1,0,1
+CD Leganés,FC Barcelona,1,0,1
+Málaga CF,FC Barcelona,0,0,0
+Sevilla FC,FC Barcelona,2,1,3
+Celta de Vigo,FC Barcelona,0,0,0
+Rayo Vallecano,FC Barcelona,0,0,0
+Real Valladolid,FC Barcelona,0,0,0
+SD Huesca,FC Barcelona,0,0,0
+RCD Mallorca,FC Barcelona,0,0,0
+CA Osasuna,FC Barcelona,0,0,0
+Granada CF,FC Barcelona,0,0,0
+Cádiz CF,FC Barcelona,0,0,0
+Elche CF,FC Barcelona,0,0,0
+UD Almería,FC Barcelona,0,0,0
+Real Madrid,Sevilla FC,3,1,4
+Atlético de Madrid,Sevilla FC,0,1,1
+Valencia CF,Sevilla FC,0,0,0
+Athletic Bilbao,Sevilla FC,0,0,0
+Real Sociedad,Sevilla FC,1,0,1
+Villarreal CF,Sevilla FC,0,0,0
+Real Betis,Sevilla FC,0,0,0
+Espanyol,Sevilla FC,0,0,0
+UD Las Palmas,Sevilla FC,0,0,0
+Girona FC,Sevilla FC,0,0,0
+Deportivo Alavés,Sevilla FC,0,0,0
+Dep. La Coruña,Sevilla FC,0,0,0
+Getafe CF,Sevilla FC,0,0,0
+Levante UD,Sevilla FC,0,0,0
+SD Eibar,Sevilla FC,1,0,1
+CD Leganés,Sevilla FC,1,0,1
+Málaga CF,Sevilla FC,0,0,0
+FC Barcelona,Sevilla FC,3,0,3
+Celta de Vigo,Sevilla FC,1,0,1
+Rayo Vallecano,Sevilla FC,0,0,0
+Real Valladolid,Sevilla FC,0,0,0
+SD Huesca,Sevilla FC,0,0,0
+RCD Mallorca,Sevilla FC,0,0,0
+CA Osasuna,Sevilla FC,0,0,0
+Granada CF,Sevilla FC,0,0,0
+Cádiz CF,Sevilla FC,0,0,0
+Elche CF,Sevilla FC,0,0,0
+UD Almería,Sevilla FC,0,0,0
+Real Madrid,Celta de Vigo,0,0,0
+Atlético de Madrid,Celta de Vigo,1,0,1
+Valencia CF,Celta de Vigo,1,1,2
+Athletic Bilbao,Celta de Vigo,1,1,2
+Real Sociedad,Celta de Vigo,0,0,0
+Villarreal CF,Celta de Vigo,0,0,0
+Real Betis,Celta de Vigo,0,3,3
+Espanyol,Celta de Vigo,0,0,0
+UD Las Palmas,Celta de Vigo,0,0,0
+Girona FC,Celta de Vigo,0,0,0
+Deportivo Alavés,Celta de Vigo,0,0,0
+Dep. La Coruña,Celta de Vigo,0,0,0
+Getafe CF,Celta de Vigo,0,0,0
+Levante UD,Celta de Vigo,0,0,0
+SD Eibar,Celta de Vigo,1,0,1
+CD Leganés,Celta de Vigo,0,0,0
+Málaga CF,Celta de Vigo,0,0,0
+FC Barcelona,Celta de Vigo,3,1,4
+Sevilla FC,Celta de Vigo,1,1,2
+Rayo Vallecano,Celta de Vigo,1,0,1
+Real Valladolid,Celta de Vigo,0,0,0
+SD Huesca,Celta de Vigo,0,0,0
+RCD Mallorca,Celta de Vigo,0,0,0
+CA Osasuna,Celta de Vigo,0,0,0
+Granada CF,Celta de Vigo,1,0,1
+Cádiz CF,Celta de Vigo,0,0,0
+Elche CF,Celta de Vigo,0,0,0
+UD Almería,Celta de Vigo,0,0,0
+Real Madrid,Rayo Vallecano,0,1,1
+Atlético de Madrid,Rayo Vallecano,2,1,3
+Valencia CF,Rayo Vallecano,0,1,1
+Athletic Bilbao,Rayo Vallecano,1,1,2
+Real Sociedad,Rayo Vallecano,0,2,2
+Villarreal CF,Rayo Vallecano,0,0,0
+Real Betis,Rayo Vallecano,0,1,1
+Espanyol,Rayo Vallecano,2,0,2
+UD Las Palmas,Rayo Vallecano,0,0,0
+Girona FC,Rayo Vallecano,0,0,0
+Deportivo Alavés,Rayo Vallecano,1,1,2
+Dep. La Coruña,Rayo Vallecano,0,0,0
+Getafe CF,Rayo Vallecano,1,0,1
+Levante UD,Rayo Vallecano,0,0,0
+SD Eibar,Rayo Vallecano,2,0,2
+CD Leganés,Rayo Vallecano,1,0,1
+Málaga CF,Rayo Vallecano,0,0,0
+FC Barcelona,Rayo Vallecano,0,0,0
+Sevilla FC,Rayo Vallecano,0,0,0
+Celta de Vigo,Rayo Vallecano,0,0,0
+Real Valladolid,Rayo Vallecano,0,0,0
+SD Huesca,Rayo Vallecano,0,0,0
+RCD Mallorca,Rayo Vallecano,0,0,0
+CA Osasuna,Rayo Vallecano,1,0,1
+Granada CF,Rayo Vallecano,0,0,0
+Cádiz CF,Rayo Vallecano,2,0,2
+Elche CF,Rayo Vallecano,0,0,0
+UD Almería,Rayo Vallecano,0,0,0
+Real Madrid,Real Valladolid,2,4,6
+Atlético de Madrid,Real Valladolid,0,0,0
+Valencia CF,Real Valladolid,0,2,2
+Athletic Bilbao,Real Valladolid,0,1,1
+Real Sociedad,Real Valladolid,0,0,0
+Villarreal CF,Real Valladolid,1,2,3
+Real Betis,Real Valladolid,0,0,0
+Espanyol,Real Valladolid,0,0,0
+UD Las Palmas,Real Valladolid,0,0,0
+Girona FC,Real Valladolid,1,0,1
+Deportivo Alavés,Real Valladolid,0,0,0
+Dep. La Coruña,Real Valladolid,0,0,0
+Getafe CF,Real Valladolid,1,1,2
+Levante UD,Real Valladolid,1,1,2
+SD Eibar,Real Valladolid,2,2,4
+CD Leganés,Real Valladolid,0,0,0
+Málaga CF,Real Valladolid,0,0,0
+FC Barcelona,Real Valladolid,0,1,1
+Sevilla FC,Real Valladolid,1,0,1
+Celta de Vigo,Real Valladolid,0,1,1
+Rayo Vallecano,Real Valladolid,0,0,0
+SD Huesca,Real Valladolid,0,0,0
+RCD Mallorca,Real Valladolid,1,0,1
+CA Osasuna,Real Valladolid,0,0,0
+Granada CF,Real Valladolid,0,0,0
+Cádiz CF,Real Valladolid,0,0,0
+Elche CF,Real Valladolid,0,0,0
+UD Almería,Real Valladolid,0,0,0
+Real Madrid,SD Huesca,0,0,0
+Atlético de Madrid,SD Huesca,0,1,1
+Valencia CF,SD Huesca,0,0,0
+Athletic Bilbao,SD Huesca,0,1,1
+Real Sociedad,SD Huesca,0,0,0
+Villarreal CF,SD Huesca,1,2,3
+Real Betis,SD Huesca,0,0,0
+Espanyol,SD Huesca,0,0,0
+UD Las Palmas,SD Huesca,0,0,0
+Girona FC,SD Huesca,0,0,0
+Deportivo Alavés,SD Huesca,0,1,1
+Dep. La Coruña,SD Huesca,0,0,0
+Getafe CF,SD Huesca,0,0,0
+Levante UD,SD Huesca,0,0,0
+SD Eibar,SD Huesca,0,0,0
+CD Leganés,SD Huesca,0,0,0
+Málaga CF,SD Huesca,0,0,0
+FC Barcelona,SD Huesca,0,0,0
+Sevilla FC,SD Huesca,0,0,0
+Celta de Vigo,SD Huesca,0,0,0
+Rayo Vallecano,SD Huesca,0,0,0
+Real Valladolid,SD Huesca,0,0,0
+RCD Mallorca,SD Huesca,0,0,0
+CA Osasuna,SD Huesca,0,0,0
+Granada CF,SD Huesca,0,0,0
+Cádiz CF,SD Huesca,0,0,0
+Elche CF,SD Huesca,0,0,0
+UD Almería,SD Huesca,0,0,0
+Real Madrid,RCD Mallorca,0,2,2
+Atlético de Madrid,RCD Mallorca,0,0,0
+Valencia CF,RCD Mallorca,2,0,2
+Athletic Bilbao,RCD Mallorca,0,0,0
+Real Sociedad,RCD Mallorca,1,0,1
+Villarreal CF,RCD Mallorca,3,2,5
+Real Betis,RCD Mallorca,1,0,1
+Espanyol,RCD Mallorca,0,0,0
+UD Las Palmas,RCD Mallorca,0,0,0
+Girona FC,RCD Mallorca,0,1,1
+Deportivo Alavés,RCD Mallorca,0,0,0
+Dep. La Coruña,RCD Mallorca,0,0,0
+Getafe CF,RCD Mallorca,2,0,2
+Levante UD,RCD Mallorca,0,0,0
+SD Eibar,RCD Mallorca,0,0,0
+CD Leganés,RCD Mallorca,0,0,0
+Málaga CF,RCD Mallorca,0,0,0
+FC Barcelona,RCD Mallorca,0,0,0
+Sevilla FC,RCD Mallorca,0,2,2
+Celta de Vigo,RCD Mallorca,0,0,0
+Rayo Vallecano,RCD Mallorca,0,0,0
+Real Valladolid,RCD Mallorca,0,0,0
+SD Huesca,RCD Mallorca,0,0,0
+CA Osasuna,RCD Mallorca,0,1,1
+Granada CF,RCD Mallorca,0,0,0
+Cádiz CF,RCD Mallorca,0,0,0
+Elche CF,RCD Mallorca,0,0,0
+UD Almería,RCD Mallorca,1,0,1
+Real Madrid,CA Osasuna,0,0,0
+Atlético de Madrid,CA Osasuna,0,3,3
+Valencia CF,CA Osasuna,0,1,1
+Athletic Bilbao,CA Osasuna,0,0,0
+Real Sociedad,CA Osasuna,1,1,2
+Villarreal CF,CA Osasuna,2,2,4
+Real Betis,CA Osasuna,2,0,2
+Espanyol,CA Osasuna,0,0,0
+UD Las Palmas,CA Osasuna,0,0,0
+Girona FC,CA Osasuna,0,0,0
+Deportivo Alavés,CA Osasuna,0,0,0
+Dep. La Coruña,CA Osasuna,0,0,0
+Getafe CF,CA Osasuna,2,1,3
+Levante UD,CA Osasuna,1,0,1
+SD Eibar,CA Osasuna,0,0,0
+CD Leganés,CA Osasuna,0,1,1
+Málaga CF,CA Osasuna,0,0,0
+FC Barcelona,CA Osasuna,1,1,2
+Sevilla FC,CA Osasuna,0,0,0
+Celta de Vigo,CA Osasuna,1,0,1
+Rayo Vallecano,CA Osasuna,1,0,1
+Real Valladolid,CA Osasuna,1,0,1
+SD Huesca,CA Osasuna,0,0,0
+RCD Mallorca,CA Osasuna,1,0,1
+Granada CF,CA Osasuna,0,0,0
+Cádiz CF,CA Osasuna,0,0,0
+Elche CF,CA Osasuna,1,0,1
+UD Almería,CA Osasuna,0,0,0
+Real Madrid,Granada CF,1,3,4
+Atlético de Madrid,Granada CF,0,2,2
+Valencia CF,Granada CF,0,0,0
+Athletic Bilbao,Granada CF,0,0,0
+Real Sociedad,Granada CF,0,0,0
+Villarreal CF,Granada CF,2,0,2
+Real Betis,Granada CF,0,0,0
+Espanyol,Granada CF,0,0,0
+UD Las Palmas,Granada CF,0,0,0
+Girona FC,Granada CF,0,0,0
+Deportivo Alavés,Granada CF,1,0,1
+Dep. La Coruña,Granada CF,0,0,0
+Getafe CF,Granada CF,1,0,1
+Levante UD,Granada CF,1,0,1
+SD Eibar,Granada CF,0,1,1
+CD Leganés,Granada CF,1,0,1
+Málaga CF,Granada CF,0,0,0
+FC Barcelona,Granada CF,1,1,2
+Sevilla FC,Granada CF,2,1,3
+Celta de Vigo,Granada CF,0,0,0
+Rayo Vallecano,Granada CF,0,0,0
+Real Valladolid,Granada CF,0,0,0
+SD Huesca,Granada CF,0,0,0
+RCD Mallorca,Granada CF,0,0,0
+CA Osasuna,Granada CF,0,0,0
+Cádiz CF,Granada CF,0,0,0
+Elche CF,Granada CF,0,0,0
+UD Almería,Granada CF,0,0,0
+Real Madrid,Cádiz CF,1,2,3
+Atlético de Madrid,Cádiz CF,0,1,1
+Valencia CF,Cádiz CF,1,1,2
+Athletic Bilbao,Cádiz CF,0,0,0
+Real Sociedad,Cádiz CF,1,1,2
+Villarreal CF,Cádiz CF,0,0,0
+Real Betis,Cádiz CF,0,1,1
+Espanyol,Cádiz CF,0,0,0
+UD Las Palmas,Cádiz CF,0,0,0
+Girona FC,Cádiz CF,0,0,0
+Deportivo Alavés,Cádiz CF,0,0,0
+Dep. La Coruña,Cádiz CF,0,0,0
+Getafe CF,Cádiz CF,1,0,1
+Levante UD,Cádiz CF,0,0,0
+SD Eibar,Cádiz CF,1,0,1
+CD Leganés,Cádiz CF,0,0,0
+Málaga CF,Cádiz CF,0,0,0
+FC Barcelona,Cádiz CF,0,0,0
+Sevilla FC,Cádiz CF,0,1,1
+Celta de Vigo,Cádiz CF,0,0,0
+Rayo Vallecano,Cádiz CF,0,0,0
+Real Valladolid,Cádiz CF,2,1,3
+SD Huesca,Cádiz CF,0,0,0
+RCD Mallorca,Cádiz CF,0,0,0
+CA Osasuna,Cádiz CF,0,0,0
+Granada CF,Cádiz CF,0,0,0
+Elche CF,Cádiz CF,2,0,2
+UD Almería,Cádiz CF,0,0,0
+Real Madrid,Elche CF,0,0,0
+Atlético de Madrid,Elche CF,0,0,0
+Valencia CF,Elche CF,0,0,0
+Athletic Bilbao,Elche CF,0,0,0
+Real Sociedad,Elche CF,0,0,0
+Villarreal CF,Elche CF,0,0,0
+Real Betis,Elche CF,1,0,1
+Espanyol,Elche CF,0,0,0
+UD Las Palmas,Elche CF,0,0,0
+Girona FC,Elche CF,0,0,0
+Deportivo Alavés,Elche CF,1,0,1
+Dep. La Coruña,Elche CF,0,0,0
+Getafe CF,Elche CF,0,0,0
+Levante UD,Elche CF,0,0,0
+SD Eibar,Elche CF,0,0,0
+CD Leganés,Elche CF,0,0,0
+Málaga CF,Elche CF,0,0,0
+FC Barcelona,Elche CF,0,1,1
+Sevilla FC,Elche CF,0,1,1
+Celta de Vigo,Elche CF,0,0,0
+Rayo Vallecano,Elche CF,0,1,1
+Real Valladolid,Elche CF,1,0,1
+SD Huesca,Elche CF,0,0,0
+RCD Mallorca,Elche CF,0,0,0
+CA Osasuna,Elche CF,0,0,0
+Granada CF,Elche CF,0,0,0
+Cádiz CF,Elche CF,0,0,0
+UD Almería,Elche CF,0,0,0
+Real Madrid,UD Almería,1,0,1
+Atlético de Madrid,UD Almería,0,0,0
+Valencia CF,UD Almería,0,0,0
+Athletic Bilbao,UD Almería,0,0,0
+Real Sociedad,UD Almería,0,0,0
+Villarreal CF,UD Almería,0,0,0
+Real Betis,UD Almería,1,0,1
+Espanyol,UD Almería,1,0,1
+UD Las Palmas,UD Almería,0,0,0
+Girona FC,UD Almería,0,0,0
+Deportivo Alavés,UD Almería,0,0,0
+Dep. La Coruña,UD Almería,0,0,0
+Getafe CF,UD Almería,0,1,1
+Levante UD,UD Almería,0,0,0
+SD Eibar,UD Almería,0,0,0
+CD Leganés,UD Almería,0,0,0
+Málaga CF,UD Almería,0,0,0
+FC Barcelona,UD Almería,0,0,0
+Sevilla FC,UD Almería,1,0,1
+Celta de Vigo,UD Almería,0,0,0
+Rayo Vallecano,UD Almería,0,0,0
+Real Valladolid,UD Almería,0,0,0
+SD Huesca,UD Almería,0,0,0
+RCD Mallorca,UD Almería,0,1,1
+CA Osasuna,UD Almería,0,0,0
+Granada CF,UD Almería,0,0,0
+Cádiz CF,UD Almería,0,0,0
+Elche CF,UD Almería,0,0,0
